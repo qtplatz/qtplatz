@@ -41,9 +41,7 @@ Prerequisite
 
 * Xcode 15 (command-line tools) needs to be installed for macOS.
 * Visual Studio 2019 needs to be installed for Windows.
-* Qt 5.12 or later version needs to be installed for the target OS.
-	* Qt 5.12.2 does not work on Debian based linux -- use Qt 5.12.1 instead.
-	* Qt 6.7.0 is supported.
+* Qt 6.10 or later version needs to be installed for the target OS.
 
 ## Current development environment
 
@@ -61,8 +59,8 @@ Build on macOS 10, 11 and 12 (x86_64)
 
 Prerequisite
 --------------
-1. Xcode Version 12.3 (12C33)
-1. Download the respective qt5 installer from [download](https://www.qt.io/download) page, and follow the instructions.
+1. Xcode Version 27.3
+1. Download the respective qt6 installer from [download](https://www.qt.io/download) page, and follow the instructions.
 
 Install dependencies for macOS (x86_64)
 ----------------------------
@@ -78,7 +76,7 @@ make qwt
 make rdkit
 ```
 
-* Boost 1.75 (1.79 preferred) is required for the needs of the boost::json library.
+* Boost 1.75 (1.85 preferred) is required for the needs of the boost::json library.
 * Qwt 6.2.0 is required since QtPlatz Version 5.2.11 and onward.
 
 Build qtplatz
@@ -103,8 +101,8 @@ Especially installed libraries for QtPlatz build, such as boost, rdkit, and depe
 
 Prerequisite
 --------------
-1. Xcode Version 13.2.1 13C100
-1. Download the qt5 source code (either download from [download](https://www.qt.io/download) or git.
+1. Xcode Version 27.3
+1. Download the qt6 source code (either download from [download](https://www.qt.io/download) or git.
 
 Build Qt5 package for arm64 arch
 --------------------------------
