@@ -15,7 +15,7 @@ xattr -d com.apple.quarantine ~/Desktop/qtplatz.app
 Additional build dependencies for Debian 12 (bookworm)
 ==================
 It might be possible to raise an error 'XKB::XKB not found' when configuring the cmake project. In such a case, check 'libxkbcommon-dev' is installed.
- 
+
 ```
 sudo apt install libxkbcommon-dev
 ```
@@ -28,8 +28,8 @@ Prerequisite
 
 1. git
 2. cmake 3.18.2
-3. c++17 compliant c/c++ compiler (Xcode 15.3|gcc-6.3|msvc-16)
-1. Qt 5.15.2 | Qt 6.5.3 | Qt 6.7.0 ([download](https://www.qt.io/download)) 
+3. c++20 compliant c/c++ compiler (Xcode 15.3|gcc-6.3|msvc-16)
+1. Qt 5.15.2 | Qt 6.5.3 | Qt 6.7.0 ([download](https://www.qt.io/download))
 2. QWT 6.2
 3. Boost-1.84 (also work with 1.73 and later versions)
 4. RDKit 2024.09 (optional, but recommended) -- RDKit should be built with a version of boost, which matches the qtplatz build.
@@ -44,6 +44,17 @@ Prerequisite
 * Qt 5.12 or later version needs to be installed for the target OS.
 	* Qt 5.12.2 does not work on Debian based linux -- use Qt 5.12.1 instead.
 	* Qt 6.7.0 is supported.
+
+## Current development environment
+
+As of December 2026:
+
+- CMake 4.4.4
+- Xcode 27.3
+- Apple Clang 21.0.0 (clang-2100.5.3.3)
+
+Compatibility with older compiler and CMake versions
+is not actively maintained.
 
 Build on macOS 10, 11 and 12 (x86_64)
 ====================
@@ -137,7 +148,7 @@ port install llvm
 make rdkit
 ```
 
-Issues on Xcode 15 (version 2379, SDK macOS 14) 
+Issues on Xcode 15 (version 2379, SDK macOS 14)
 -------------------------------------
 Recently released Xcode 15 contains Clang-15 toolchains that break build for at least boost-1_79 through boost-1.82 due to c++-17 removing std::unary_function and std::binary_function, which were marked as deprecated since c++11.  See https://github.com/boostorg/container_hash/issues/22
 A quick fix for this is to modify two header files, as listed below.
